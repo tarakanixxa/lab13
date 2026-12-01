@@ -1,0 +1,1 @@
+{"date": "YYYY-MM-DD", "provider": "TODO", "model": "TODO", "model_version": "TODO", "temperature": 0, "seed": null, "prompt_version": "metal-detail-extract-v1", "doc_id": "D001", "raw_output": "TODO: paste exact raw response", "human_decision": "pending", "validation": "pending", "retries": 0, "tokens_in": null, "tokens_out": null, "cost_usd": null}

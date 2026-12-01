@@ -1,0 +1,161 @@
+id,claim,type,source,verification_level,status,comment
+G0001,Токарний верстат ЧПК-01 обробляє PRODUCT.,fact,D001,V1,pending,Synthetic evidence; requires human/domain validation
+G0002,Партія ВАЛ-100 виготовляється з MATERIAL.,fact,D001,V1,pending,Synthetic evidence; requires human/domain validation
+G0003,Токарний верстат ЧПК-01 виконує операцію OPERATION.,fact,D001,V1,pending,Synthetic evidence; requires human/domain validation
+G0004,Операція чорнове точіння використовує інструмент TOOL.,fact,D001,V1,pending,Synthetic evidence; requires human/domain validation
+G0005,Токарний верстат ЧПК-01 має параметр PARAMETER.,fact,D001,V1,pending,Synthetic evidence; requires human/domain validation
+G0006,вал із сталі 45 має матеріал MATERIAL.,fact,D001,V1,pending,Synthetic evidence; requires human/domain validation
+G0007,Інструмент різець CNMG застосовується для операції OPERATION.,fact,D001,V1,pending,Synthetic evidence; requires human/domain validation
+G0008,Механічний цех містить обладнання EQUIPMENT.,fact,D001,V1,pending,Synthetic evidence; requires human/domain validation
+G0009,Токарний верстат ЧПК-02 обробляє PRODUCT.,fact,D002,V1,pending,Synthetic evidence; requires human/domain validation
+G0010,Партія ВАЛ-101 виготовляється з MATERIAL.,fact,D002,V1,pending,Synthetic evidence; requires human/domain validation
+G0011,Токарний верстат ЧПК-02 виконує операцію OPERATION.,fact,D002,V1,pending,Synthetic evidence; requires human/domain validation
+G0012,Операція чистове точіння використовує інструмент TOOL.,fact,D002,V1,pending,Synthetic evidence; requires human/domain validation
+G0013,Токарний верстат ЧПК-02 має параметр PARAMETER.,fact,D002,V1,pending,Synthetic evidence; requires human/domain validation
+G0014,вал із сталі 45 має матеріал MATERIAL.,fact,D002,V1,pending,Synthetic evidence; requires human/domain validation
+G0015,Інструмент свердло Ø10 застосовується для операції OPERATION.,fact,D002,V1,pending,Synthetic evidence; requires human/domain validation
+G0016,Механічний цех містить обладнання EQUIPMENT.,fact,D002,V1,pending,Synthetic evidence; requires human/domain validation
+G0017,Токарний верстат ЧПК-03 обробляє PRODUCT.,fact,D003,V1,pending,Synthetic evidence; requires human/domain validation
+G0018,Партія ВАЛ-102 виготовляється з MATERIAL.,fact,D003,V1,pending,Synthetic evidence; requires human/domain validation
+G0019,Токарний верстат ЧПК-03 виконує операцію OPERATION.,fact,D003,V1,pending,Synthetic evidence; requires human/domain validation
+G0020,Операція свердління використовує інструмент TOOL.,fact,D003,V1,pending,Synthetic evidence; requires human/domain validation
+G0021,Токарний верстат ЧПК-03 має параметр PARAMETER.,fact,D003,V1,pending,Synthetic evidence; requires human/domain validation
+G0022,вал із сталі 45 має матеріал MATERIAL.,fact,D003,V1,pending,Synthetic evidence; requires human/domain validation
+G0023,Інструмент штангенциркуль застосовується для операції OPERATION.,fact,D003,V1,pending,Synthetic evidence; requires human/domain validation
+G0024,Механічний цех містить обладнання EQUIPMENT.,fact,D003,V1,pending,Synthetic evidence; requires human/domain validation
+G0025,Токарний верстат ЧПК-04 обробляє PRODUCT.,fact,D004,V1,pending,Synthetic evidence; requires human/domain validation
+G0026,Партія ВАЛ-103 виготовляється з MATERIAL.,fact,D004,V1,pending,Synthetic evidence; requires human/domain validation
+G0027,Токарний верстат ЧПК-04 виконує операцію OPERATION.,fact,D004,V1,pending,Synthetic evidence; requires human/domain validation
+G0028,Операція контроль розміру використовує інструмент TOOL.,fact,D004,V1,pending,Synthetic evidence; requires human/domain validation
+G0029,Токарний верстат ЧПК-04 має параметр PARAMETER.,fact,D004,V1,pending,Synthetic evidence; requires human/domain validation
+G0030,вал із сталі 45 має матеріал MATERIAL.,fact,D004,V1,pending,Synthetic evidence; requires human/domain validation
+G0031,Інструмент мікрометр застосовується для операції OPERATION.,fact,D004,V1,pending,Synthetic evidence; requires human/domain validation
+G0032,Механічний цех містить обладнання EQUIPMENT.,fact,D004,V1,pending,Synthetic evidence; requires human/domain validation
+G0033,Токарний верстат ЧПК-01 обробляє PRODUCT.,fact,D005,V1,pending,Synthetic evidence; requires human/domain validation
+G0034,Партія ВАЛ-104 виготовляється з MATERIAL.,fact,D005,V1,pending,Synthetic evidence; requires human/domain validation
+G0035,Токарний верстат ЧПК-01 виконує операцію OPERATION.,fact,D005,V1,pending,Synthetic evidence; requires human/domain validation
+G0036,Операція чорнове точіння використовує інструмент TOOL.,fact,D005,V1,pending,Synthetic evidence; requires human/domain validation
+G0037,Токарний верстат ЧПК-01 має параметр PARAMETER.,fact,D005,V1,pending,Synthetic evidence; requires human/domain validation
+G0038,вал із сталі 45 має матеріал MATERIAL.,fact,D005,V1,pending,Synthetic evidence; requires human/domain validation
+G0039,Інструмент різець CNMG застосовується для операції OPERATION.,fact,D005,V1,pending,Synthetic evidence; requires human/domain validation
+G0040,Механічний цех містить обладнання EQUIPMENT.,fact,D005,V1,pending,Synthetic evidence; requires human/domain validation
+G0041,Токарний верстат ЧПК-02 обробляє PRODUCT.,fact,D006,V1,pending,Synthetic evidence; requires human/domain validation
+G0042,Партія ВАЛ-105 виготовляється з MATERIAL.,fact,D006,V1,pending,Synthetic evidence; requires human/domain validation
+G0043,Токарний верстат ЧПК-02 виконує операцію OPERATION.,fact,D006,V1,pending,Synthetic evidence; requires human/domain validation
+G0044,Операція чистове точіння використовує інструмент TOOL.,fact,D006,V1,pending,Synthetic evidence; requires human/domain validation
+G0045,Токарний верстат ЧПК-02 має параметр PARAMETER.,fact,D006,V1,pending,Synthetic evidence; requires human/domain validation
+G0046,вал із сталі 45 має матеріал MATERIAL.,fact,D006,V1,pending,Synthetic evidence; requires human/domain validation
+G0047,Інструмент свердло Ø10 застосовується для операції OPERATION.,fact,D006,V1,pending,Synthetic evidence; requires human/domain validation
+G0048,Механічний цех містить обладнання EQUIPMENT.,fact,D006,V1,pending,Synthetic evidence; requires human/domain validation
+G0049,Токарний верстат ЧПК-03 обробляє PRODUCT.,fact,D007,V1,pending,Synthetic evidence; requires human/domain validation
+G0050,Партія ВАЛ-106 виготовляється з MATERIAL.,fact,D007,V1,pending,Synthetic evidence; requires human/domain validation
+G0051,Токарний верстат ЧПК-03 виконує операцію OPERATION.,fact,D007,V1,pending,Synthetic evidence; requires human/domain validation
+G0052,Операція свердління використовує інструмент TOOL.,fact,D007,V1,pending,Synthetic evidence; requires human/domain validation
+G0053,Токарний верстат ЧПК-03 має параметр PARAMETER.,fact,D007,V1,pending,Synthetic evidence; requires human/domain validation
+G0054,вал із сталі 45 має матеріал MATERIAL.,fact,D007,V1,pending,Synthetic evidence; requires human/domain validation
+G0055,Інструмент штангенциркуль застосовується для операції OPERATION.,fact,D007,V1,pending,Synthetic evidence; requires human/domain validation
+G0056,Механічний цех містить обладнання EQUIPMENT.,fact,D007,V1,pending,Synthetic evidence; requires human/domain validation
+G0057,Токарний верстат ЧПК-04 обробляє PRODUCT.,fact,D008,V1,pending,Synthetic evidence; requires human/domain validation
+G0058,Партія ВАЛ-107 виготовляється з MATERIAL.,fact,D008,V1,pending,Synthetic evidence; requires human/domain validation
+G0059,Токарний верстат ЧПК-04 виконує операцію OPERATION.,fact,D008,V1,pending,Synthetic evidence; requires human/domain validation
+G0060,Операція контроль розміру використовує інструмент TOOL.,fact,D008,V1,pending,Synthetic evidence; requires human/domain validation
+G0061,Токарний верстат ЧПК-04 має параметр PARAMETER.,fact,D008,V1,pending,Synthetic evidence; requires human/domain validation
+G0062,вал із сталі 45 має матеріал MATERIAL.,fact,D008,V1,pending,Synthetic evidence; requires human/domain validation
+G0063,Інструмент мікрометр застосовується для операції OPERATION.,fact,D008,V1,pending,Synthetic evidence; requires human/domain validation
+G0064,Механічний цех містить обладнання EQUIPMENT.,fact,D008,V1,pending,Synthetic evidence; requires human/domain validation
+G0065,Токарний верстат ЧПК-01 обробляє PRODUCT.,fact,D009,V1,pending,Synthetic evidence; requires human/domain validation
+G0066,Партія ВАЛ-108 виготовляється з MATERIAL.,fact,D009,V1,pending,Synthetic evidence; requires human/domain validation
+G0067,Токарний верстат ЧПК-01 виконує операцію OPERATION.,fact,D009,V1,pending,Synthetic evidence; requires human/domain validation
+G0068,Операція чорнове точіння використовує інструмент TOOL.,fact,D009,V1,pending,Synthetic evidence; requires human/domain validation
+G0069,Токарний верстат ЧПК-01 має параметр PARAMETER.,fact,D009,V1,pending,Synthetic evidence; requires human/domain validation
+G0070,вал із сталі 45 має матеріал MATERIAL.,fact,D009,V1,pending,Synthetic evidence; requires human/domain validation
+G0071,Інструмент різець CNMG застосовується для операції OPERATION.,fact,D009,V1,pending,Synthetic evidence; requires human/domain validation
+G0072,Механічний цех містить обладнання EQUIPMENT.,fact,D009,V1,pending,Synthetic evidence; requires human/domain validation
+G0073,Токарний верстат ЧПК-02 обробляє PRODUCT.,fact,D010,V1,pending,Synthetic evidence; requires human/domain validation
+G0074,Партія ВАЛ-109 виготовляється з MATERIAL.,fact,D010,V1,pending,Synthetic evidence; requires human/domain validation
+G0075,Токарний верстат ЧПК-02 виконує операцію OPERATION.,fact,D010,V1,pending,Synthetic evidence; requires human/domain validation
+G0076,Операція чистове точіння використовує інструмент TOOL.,fact,D010,V1,pending,Synthetic evidence; requires human/domain validation
+G0077,Токарний верстат ЧПК-02 має параметр PARAMETER.,fact,D010,V1,pending,Synthetic evidence; requires human/domain validation
+G0078,вал із сталі 45 має матеріал MATERIAL.,fact,D010,V1,pending,Synthetic evidence; requires human/domain validation
+G0079,Інструмент свердло Ø10 застосовується для операції OPERATION.,fact,D010,V1,pending,Synthetic evidence; requires human/domain validation
+G0080,Механічний цех містить обладнання EQUIPMENT.,fact,D010,V1,pending,Synthetic evidence; requires human/domain validation
+G0081,Токарний верстат ЧПК-03 обробляє PRODUCT.,fact,D011,V1,pending,Synthetic evidence; requires human/domain validation
+G0082,Партія ВАЛ-110 виготовляється з MATERIAL.,fact,D011,V1,pending,Synthetic evidence; requires human/domain validation
+G0083,Токарний верстат ЧПК-03 виконує операцію OPERATION.,fact,D011,V1,pending,Synthetic evidence; requires human/domain validation
+G0084,Операція свердління використовує інструмент TOOL.,fact,D011,V1,pending,Synthetic evidence; requires human/domain validation
+G0085,Токарний верстат ЧПК-03 має параметр PARAMETER.,fact,D011,V1,pending,Synthetic evidence; requires human/domain validation
+G0086,вал із сталі 45 має матеріал MATERIAL.,fact,D011,V1,pending,Synthetic evidence; requires human/domain validation
+G0087,Інструмент штангенциркуль застосовується для операції OPERATION.,fact,D011,V1,pending,Synthetic evidence; requires human/domain validation
+G0088,Механічний цех містить обладнання EQUIPMENT.,fact,D011,V1,pending,Synthetic evidence; requires human/domain validation
+G0089,Токарний верстат ЧПК-04 обробляє PRODUCT.,fact,D012,V1,pending,Synthetic evidence; requires human/domain validation
+G0090,Партія ВАЛ-111 виготовляється з MATERIAL.,fact,D012,V1,pending,Synthetic evidence; requires human/domain validation
+G0091,Токарний верстат ЧПК-04 виконує операцію OPERATION.,fact,D012,V1,pending,Synthetic evidence; requires human/domain validation
+G0092,Операція контроль розміру використовує інструмент TOOL.,fact,D012,V1,pending,Synthetic evidence; requires human/domain validation
+G0093,Токарний верстат ЧПК-04 має параметр PARAMETER.,fact,D012,V1,pending,Synthetic evidence; requires human/domain validation
+G0094,вал із сталі 45 має матеріал MATERIAL.,fact,D012,V1,pending,Synthetic evidence; requires human/domain validation
+G0095,Інструмент мікрометр застосовується для операції OPERATION.,fact,D012,V1,pending,Synthetic evidence; requires human/domain validation
+G0096,Механічний цех містить обладнання EQUIPMENT.,fact,D012,V1,pending,Synthetic evidence; requires human/domain validation
+G0097,Токарний верстат ЧПК-01 обробляє PRODUCT.,fact,D013,V1,pending,Synthetic evidence; requires human/domain validation
+G0098,Партія ВАЛ-112 виготовляється з MATERIAL.,fact,D013,V1,pending,Synthetic evidence; requires human/domain validation
+G0099,Токарний верстат ЧПК-01 виконує операцію OPERATION.,fact,D013,V1,pending,Synthetic evidence; requires human/domain validation
+G0100,Операція чорнове точіння використовує інструмент TOOL.,fact,D013,V1,pending,Synthetic evidence; requires human/domain validation
+G0101,Токарний верстат ЧПК-01 має параметр PARAMETER.,fact,D013,V1,pending,Synthetic evidence; requires human/domain validation
+G0102,вал із сталі 45 має матеріал MATERIAL.,fact,D013,V1,pending,Synthetic evidence; requires human/domain validation
+G0103,Інструмент різець CNMG застосовується для операції OPERATION.,fact,D013,V1,pending,Synthetic evidence; requires human/domain validation
+G0104,Механічний цех містить обладнання EQUIPMENT.,fact,D013,V1,pending,Synthetic evidence; requires human/domain validation
+G0105,Токарний верстат ЧПК-02 обробляє PRODUCT.,fact,D014,V1,pending,Synthetic evidence; requires human/domain validation
+G0106,Партія ВАЛ-113 виготовляється з MATERIAL.,fact,D014,V1,pending,Synthetic evidence; requires human/domain validation
+G0107,Токарний верстат ЧПК-02 виконує операцію OPERATION.,fact,D014,V1,pending,Synthetic evidence; requires human/domain validation
+G0108,Операція чистове точіння використовує інструмент TOOL.,fact,D014,V1,pending,Synthetic evidence; requires human/domain validation
+G0109,Токарний верстат ЧПК-02 має параметр PARAMETER.,fact,D014,V1,pending,Synthetic evidence; requires human/domain validation
+G0110,вал із сталі 45 має матеріал MATERIAL.,fact,D014,V1,pending,Synthetic evidence; requires human/domain validation
+G0111,Інструмент свердло Ø10 застосовується для операції OPERATION.,fact,D014,V1,pending,Synthetic evidence; requires human/domain validation
+G0112,Механічний цех містить обладнання EQUIPMENT.,fact,D014,V1,pending,Synthetic evidence; requires human/domain validation
+G0113,Токарний верстат ЧПК-03 обробляє PRODUCT.,fact,D015,V1,pending,Synthetic evidence; requires human/domain validation
+G0114,Партія ВАЛ-114 виготовляється з MATERIAL.,fact,D015,V1,pending,Synthetic evidence; requires human/domain validation
+G0115,Токарний верстат ЧПК-03 виконує операцію OPERATION.,fact,D015,V1,pending,Synthetic evidence; requires human/domain validation
+G0116,Операція свердління використовує інструмент TOOL.,fact,D015,V1,pending,Synthetic evidence; requires human/domain validation
+G0117,Токарний верстат ЧПК-03 має параметр PARAMETER.,fact,D015,V1,pending,Synthetic evidence; requires human/domain validation
+G0118,вал із сталі 45 має матеріал MATERIAL.,fact,D015,V1,pending,Synthetic evidence; requires human/domain validation
+G0119,Інструмент штангенциркуль застосовується для операції OPERATION.,fact,D015,V1,pending,Synthetic evidence; requires human/domain validation
+G0120,Механічний цех містить обладнання EQUIPMENT.,fact,D015,V1,pending,Synthetic evidence; requires human/domain validation
+G0121,Токарний верстат ЧПК-04 обробляє PRODUCT.,fact,D016,V1,pending,Synthetic evidence; requires human/domain validation
+G0122,Партія ВАЛ-115 виготовляється з MATERIAL.,fact,D016,V1,pending,Synthetic evidence; requires human/domain validation
+G0123,Токарний верстат ЧПК-04 виконує операцію OPERATION.,fact,D016,V1,pending,Synthetic evidence; requires human/domain validation
+G0124,Операція контроль розміру використовує інструмент TOOL.,fact,D016,V1,pending,Synthetic evidence; requires human/domain validation
+G0125,Токарний верстат ЧПК-04 має параметр PARAMETER.,fact,D016,V1,pending,Synthetic evidence; requires human/domain validation
+G0126,вал із сталі 45 має матеріал MATERIAL.,fact,D016,V1,pending,Synthetic evidence; requires human/domain validation
+G0127,Інструмент мікрометр застосовується для операції OPERATION.,fact,D016,V1,pending,Synthetic evidence; requires human/domain validation
+G0128,Механічний цех містить обладнання EQUIPMENT.,fact,D016,V1,pending,Synthetic evidence; requires human/domain validation
+G0129,Токарний верстат ЧПК-01 обробляє PRODUCT.,fact,D017,V1,pending,Synthetic evidence; requires human/domain validation
+G0130,Партія ВАЛ-116 виготовляється з MATERIAL.,fact,D017,V1,pending,Synthetic evidence; requires human/domain validation
+G0131,Токарний верстат ЧПК-01 виконує операцію OPERATION.,fact,D017,V1,pending,Synthetic evidence; requires human/domain validation
+G0132,Операція чорнове точіння використовує інструмент TOOL.,fact,D017,V1,pending,Synthetic evidence; requires human/domain validation
+G0133,Токарний верстат ЧПК-01 має параметр PARAMETER.,fact,D017,V1,pending,Synthetic evidence; requires human/domain validation
+G0134,вал із сталі 45 має матеріал MATERIAL.,fact,D017,V1,pending,Synthetic evidence; requires human/domain validation
+G0135,Інструмент різець CNMG застосовується для операції OPERATION.,fact,D017,V1,pending,Synthetic evidence; requires human/domain validation
+G0136,Механічний цех містить обладнання EQUIPMENT.,fact,D017,V1,pending,Synthetic evidence; requires human/domain validation
+G0137,Токарний верстат ЧПК-02 обробляє PRODUCT.,fact,D018,V1,pending,Synthetic evidence; requires human/domain validation
+G0138,Партія ВАЛ-117 виготовляється з MATERIAL.,fact,D018,V1,pending,Synthetic evidence; requires human/domain validation
+G0139,Токарний верстат ЧПК-02 виконує операцію OPERATION.,fact,D018,V1,pending,Synthetic evidence; requires human/domain validation
+G0140,Операція чистове точіння використовує інструмент TOOL.,fact,D018,V1,pending,Synthetic evidence; requires human/domain validation
+G0141,Токарний верстат ЧПК-02 має параметр PARAMETER.,fact,D018,V1,pending,Synthetic evidence; requires human/domain validation
+G0142,вал із сталі 45 має матеріал MATERIAL.,fact,D018,V1,pending,Synthetic evidence; requires human/domain validation
+G0143,Інструмент свердло Ø10 застосовується для операції OPERATION.,fact,D018,V1,pending,Synthetic evidence; requires human/domain validation
+G0144,Механічний цех містить обладнання EQUIPMENT.,fact,D018,V1,pending,Synthetic evidence; requires human/domain validation
+G0145,Токарний верстат ЧПК-03 обробляє PRODUCT.,fact,D019,V1,pending,Synthetic evidence; requires human/domain validation
+G0146,Партія ВАЛ-118 виготовляється з MATERIAL.,fact,D019,V1,pending,Synthetic evidence; requires human/domain validation
+G0147,Токарний верстат ЧПК-03 виконує операцію OPERATION.,fact,D019,V1,pending,Synthetic evidence; requires human/domain validation
+G0148,Операція свердління використовує інструмент TOOL.,fact,D019,V1,pending,Synthetic evidence; requires human/domain validation
+G0149,Токарний верстат ЧПК-03 має параметр PARAMETER.,fact,D019,V1,pending,Synthetic evidence; requires human/domain validation
+G0150,вал із сталі 45 має матеріал MATERIAL.,fact,D019,V1,pending,Synthetic evidence; requires human/domain validation
+G0151,Інструмент штангенциркуль застосовується для операції OPERATION.,fact,D019,V1,pending,Synthetic evidence; requires human/domain validation
+G0152,Механічний цех містить обладнання EQUIPMENT.,fact,D019,V1,pending,Synthetic evidence; requires human/domain validation
+G0153,Токарний верстат ЧПК-04 обробляє PRODUCT.,fact,D020,V1,pending,Synthetic evidence; requires human/domain validation
+G0154,Партія ВАЛ-119 виготовляється з MATERIAL.,fact,D020,V1,pending,Synthetic evidence; requires human/domain validation
+G0155,Токарний верстат ЧПК-04 виконує операцію OPERATION.,fact,D020,V1,pending,Synthetic evidence; requires human/domain validation
+G0156,Операція контроль розміру використовує інструмент TOOL.,fact,D020,V1,pending,Synthetic evidence; requires human/domain validation
+G0157,Токарний верстат ЧПК-04 має параметр PARAMETER.,fact,D020,V1,pending,Synthetic evidence; requires human/domain validation
+G0158,вал із сталі 45 має матеріал MATERIAL.,fact,D020,V1,pending,Synthetic evidence; requires human/domain validation
+G0159,Інструмент мікрометр застосовується для операції OPERATION.,fact,D020,V1,pending,Synthetic evidence; requires human/domain validation
+G0160,Механічний цех містить обладнання EQUIPMENT.,fact,D020,V1,pending,Synthetic evidence; requires human/domain validation
